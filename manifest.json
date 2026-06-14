@@ -1,0 +1,15 @@
+{
+  "name": "QuietNet public release pages",
+  "files": [
+    {
+      "path": "privacy.html",
+      "bytes": 2491,
+      "sha256": "7ab3638fde47ecc8c42d17f897fbabd5bb28c37aeffe12941aec6181a2498a9e"
+    },
+    {
+      "path": "support.html",
+      "bytes": 1913,
+      "sha256": "499929ebab3c831b7a809978178b39c99cf7edb3f3602fcfdcade27a4604b60f"
+    }
+  ]
+}
