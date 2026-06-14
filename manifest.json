@@ -1,15 +1,15 @@
 {
-  "name": "QuietNet public release pages",
+  "name": "HushWeb Blocker public release pages",
   "files": [
     {
       "path": "privacy.html",
-      "bytes": 2491,
-      "sha256": "7ab3638fde47ecc8c42d17f897fbabd5bb28c37aeffe12941aec6181a2498a9e"
+      "bytes": 2575,
+      "sha256": "259e17010eafb8194a9af3c430f21cba67b0b193fc4be3cd1c4cbb3b194a0db1"
     },
     {
       "path": "support.html",
-      "bytes": 1913,
-      "sha256": "499929ebab3c831b7a809978178b39c99cf7edb3f3602fcfdcade27a4604b60f"
+      "bytes": 1980,
+      "sha256": "a83598b326eb258c599cedec5df7daad80cc7646488cebdcdde15345540903c1"
     }
   ]
 }
