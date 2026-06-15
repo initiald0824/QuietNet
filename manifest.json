@@ -8,8 +8,15 @@
     },
     {
       "path": "support.html",
-      "bytes": 1980,
-      "sha256": "a83598b326eb258c599cedec5df7daad80cc7646488cebdcdde15345540903c1"
+      "bytes": 2044,
+      "sha256": "ddb21c4ce4ba3fef456990c85edeb2d0f18f23df65da5d8d0b8e4db2548f36eb"
     }
-  ]
+  ],
+  "hosting": {
+    "deployDirectoryContentsTo": "GitHub Pages publish root",
+    "expectedURLs": {
+      "privacy.html": "https://initiald0824.github.io/QuietNet/privacy.html",
+      "support.html": "https://initiald0824.github.io/QuietNet/support.html"
+    }
+  }
 }
